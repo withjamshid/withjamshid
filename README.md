@@ -21,8 +21,8 @@ I design and build web apps, mobile apps and browser games for people in Uzbekis
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://jamshidbek2005.github.io/karvon/"><img src="assets/karvon.jpg" alt="Silk Road: Caravan title screen with camels in Samarkand"></a>
-      <h3><a href="https://jamshidbek2005.github.io/karvon/">Silk Road: Caravan</a></h3>
+      <a href="https://withjamshid.github.io/karvon/"><img src="assets/karvon.jpg" alt="Silk Road: Caravan title screen with camels in Samarkand"></a>
+      <h3><a href="https://withjamshid.github.io/karvon/">Silk Road: Caravan</a></h3>
       <p>An idle trading game. Lead camel caravans along historic roads from Samarkand to Baghdad. Free to play in the browser, with an Android version in progress.</p>
       <p><code>TypeScript</code> <code>Three.js</code> <code>GSAP</code> <code>Capacitor</code></p>
     </td>
